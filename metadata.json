@@ -1,0 +1,6 @@
+{
+  "name": "AI-Exam Architect",
+  "description": "AI-powered exam and blueprint creator for Indonesian teachers, supporting Kurikulum Merdeka, 2013, KBC, and Hybrid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
